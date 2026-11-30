@@ -25,4 +25,10 @@ Pause command: kill -STOP <PID>
 The -STOP option pauses the process
 Resume command: kill -CONT <PID>
 The -CONT continues a process
+
+Exercise 5: 
+used two C files The first file contains a function called hello() and the second file calls this function.
+
+Exercise 6:
+created a simple C program and compiled it using GCC
  
