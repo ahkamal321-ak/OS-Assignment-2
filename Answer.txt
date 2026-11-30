@@ -1,0 +1,28 @@
+What is the job of the linker ?
+-Linked files and produce an executable.
+
+what is the job of the Loader ?
+-Loader is an operating system component executable program into memory.
+
+Exercise 1 :
+fork(): creates a new process .
+The new process child process .
+
+Exercise 2 :
+Command: sleep 300 &
+This command starts the sleep process for 300 seconds in the background
+Command: jobs
+This command lists the background jobs running in the current terminal 
+
+Exercise 3 :
+ps aux | grep sleep :
+This command displays processes and searches the output for the word sleep
+kill <PID> :Replace the PID with actual process ID 
+
+
+Exercise 4:
+Pause command: kill -STOP <PID> 
+The -STOP option pauses the process
+Resume command: kill -CONT <PID>
+The -CONT continues a process
+ 

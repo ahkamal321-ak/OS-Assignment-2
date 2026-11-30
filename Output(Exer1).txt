@@ -1,0 +1,7 @@
+labex:Desktop/ $ mkdir Assignment_2  
+labex:Desktop/ $ cd  Assignment_2
+labex:Assignment_2/ $ nano process_creation.c
+labex:Assignment_2/ $ gcc process_creation.c -o proc
+labex:Assignment_2/ $ ./process_creation
+This is the parent process.PID:1415
+This is the child prcess.PID:1416
